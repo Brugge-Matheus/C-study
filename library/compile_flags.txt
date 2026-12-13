@@ -1,0 +1,4 @@
+-std=c2x
+-Iincludes
+-Wall
+-Wextra
