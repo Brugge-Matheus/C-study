@@ -99,6 +99,7 @@ Node* get_element_in_list(Node* head, Node* tail, int value)
   return node;
 }
 
+// Oque é: uma coleção linear de elementos (nós), onde cada nó armazena um valor e um ponteiro para o próximo nó e outro ponteiro para o nó anterior, fazendo assim uma comunicação bi-direcional.
 int main(void)
 {
   Node* head = NULL;
