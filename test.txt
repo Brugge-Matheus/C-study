@@ -1,0 +1,1 @@
+Writing in screen using write syscall
