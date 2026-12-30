@@ -20,6 +20,13 @@ void *double_n(void *arg)
   return NULL;
 }
 
+void free_thread(Thread **params_t)
+{
+  for (i32 i = 0; i < N; i++) {
+    free(params_t[i]);
+  }
+}
+
 i32 main(void)
 {
   pthread_t thread[N];
@@ -49,6 +56,8 @@ i32 main(void)
   for(i32 i = 0; i < N; i++) {
     printf("Thread %d values: ID: %d | VALUE: %d\n", i + 1, params_t[i]->id, params_t[i]->value);
   }
+
+  free_thread(params_t);
 
   return 0;
 }
